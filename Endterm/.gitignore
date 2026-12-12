@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.iml
+.DS_Store
+
+# Firebase: every developer puts their own configuration file into app/ (see README.md)
+google-services.json
+# Never commit keys
+*.jks
+*.keystore
+*service-account*.json
+*adminsdk*.json
